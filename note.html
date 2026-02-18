@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Notes App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>📝 My Notes</h1>
+
+    <!-- Search -->
+    <input type="text" id="search-input" placeholder="Search notes..." oninput="renderNotes()">
+
+    <!-- Add Note -->
+    <input type="text" id="f-title" placeholder="Note title">
+    <textarea id="f-body" placeholder="Write your note..."></textarea>
+    <button onclick="saveNote()">Save Note</button>
+
+    <!-- Notes List -->
+    <div id="notes-grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
